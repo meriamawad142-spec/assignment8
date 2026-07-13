@@ -1,0 +1,345 @@
+:root {
+  --main-color: #7f22fe;
+}
+body {
+  font-family: "Inter", sans-serif;
+}
+.navbar {
+  transition:
+    background-color 0.3s ease,
+    backdrop-filter 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.navbar.scrolled {
+  background-color: rgba(255, 255, 255, 0.75) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+.color {
+  color: var(--main-color);
+}
+.contacticon {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(135deg, #8022f4 0%, #6336fa 100%);
+
+  box-shadow: 0px 10px 25px rgba(99, 54, 250, 0.3);
+}
+.navpara {
+  font-size: 12px;
+  color: oklch(0.551 0.027 264.364);
+  font-weight: 500;
+}
+.btns,
+.save {
+  background: linear-gradient(135deg, #8022f4 0%, #6336fa 100%);
+  font-size: 14px;
+  transition: 0.3s;
+}
+.save:hover {
+  box-shadow: 0px 10px 25px rgba(99, 54, 250, 0.3);
+}
+.btns:hover {
+  box-shadow: 0px 10px 25px rgba(99, 54, 250, 0.3);
+  transform: translatey(-3px);
+}
+.imgholdnav {
+  width: 40px;
+  height: 40px;
+}
+.btnn:hover {
+  background-color: #f3f4f6;
+}
+.btnn {
+  transition: 0.3s;
+}
+.total {
+  font-size: 12px;
+}
+.blueshadow {
+  box-shadow: 0px 15px 30px rgba(0, 122, 255, 0.25);
+}
+.bg-yellow {
+  background: linear-gradient(180deg, #ffaa00 0%, #ff7700 100%);
+}
+.yellowshadow {
+  box-shadow: 0px 2px 30px rgba(255, 119, 0, 0.35);
+}
+.bg-red {
+  background: linear-gradient(180deg, #ff0f3b 0%, #d6002a 100%);
+}
+.redshadow {
+  box-shadow: 0px 10px 15px rgba(214, 0, 42, 0.25);
+}
+.location {
+  position: absolute;
+  top: 50%;
+  left: 1rem;
+  transform: translateY(-50%);
+}
+.textcolor {
+  color: #d1d5dc;
+}
+input::placeholder {
+  color: #99a1af !important;
+}
+.divhold {
+  background-color: #f3f4f6;
+}
+.favpara {
+  font-size: 11px;
+}
+.bg-lightyellow {
+  background-color: #fff7ed;
+}
+.border-grey-100 {
+  border-color: oklch(96.7% 0.003 264.542);
+}
+.content {
+  max-height: 320px;
+}
+.bg-lightred {
+  background-color: #fef1f2;
+}
+.formicon {
+  width: 96px;
+  height: 96px;
+}
+.camera,
+.cancel {
+  color: oklch(0.373 0.034 259.733);
+  font-size: 14px;
+  font-weight: 500;
+  background-color: #f3f4f6;
+  cursor: pointer;
+}
+.camera:hover,
+.cancel:hover {
+  background-color: #e5e7eb;
+}
+form label {
+  font-size: 14px;
+  color: oklch(0.373 0.034 259.733);
+}
+.h-90 {
+  max-height: 90vh;
+}
+.scrollbar-hide {
+  scrollbar-width: none;
+}
+
+.modal-content {
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header.position {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 18827 !important;
+  background-color: #fff;
+}
+
+.modal-body {
+  overflow-y: auto;
+}
+input#fav {
+  width: 20px;
+  height: 20px;
+}
+input#emergency {
+  width: 20px;
+  height: 20px;
+}
+.form-control:focus {
+  box-shadow: 0 0 0 0.15rem rgba(168, 85, 247, 0.25);
+  border-color: #8a46ff;
+
+  outline: none;
+}
+.pink {
+  background-color: #f30968;
+}
+.w-56 {
+  width: 56px;
+}
+.h-56 {
+  height: 56px;
+}
+
+.star {
+  width: 20px;
+  height: 20px;
+}
+.locate {
+  position: absolute;
+  top: -0.125px;
+  right: -5px;
+}
+.fa-8 {
+  font-size: 8px;
+}
+.fa-9 {
+  font-size: 9px;
+}
+.locate2 {
+  position: absolute;
+  bottom: -0.125px;
+  right: -5px;
+}
+.phone {
+  width: 24px;
+  height: 24px;
+  background-color: #dbeafe;
+}
+.wh-24 {
+  width: 24px;
+  height: 24px;
+}
+.envelope {
+  background-color: #ede9fe;
+
+  color: #7f22fe;
+}
+.location-dot {
+  background-color: #d0fae5;
+  width: 24px;
+  height: 24px;
+  color: #009966;
+}
+.fs-14 {
+  font-size: 14px;
+}
+.fs-11 {
+  font-size: 11px;
+}
+
+.fs-12 {
+  font-size: 12px;
+}
+.lightgreen {
+  color: #009966;
+  background-color: #d0fae5;
+}
+.mintgreen {
+  background-color: oklch(97.9% 0.021 166.113);
+  color: #009966;
+  transition: 0.3s;
+}
+.mintgreen:hover {
+  background-color: #d0fae5;
+}
+.wh-36 {
+  width: 36px;
+  height: 36px;
+}
+.envelope2 {
+  color: #7f22fe;
+  background-color: #f5f3ff;
+  transition: 0.3s;
+}
+.envelope2:hover {
+  background-color: #ede9fe;
+  color: #ffb900;
+}
+.actions {
+  color:;
+}
+.staraction {
+  transition: 0.3s;
+  color: gray;
+}
+.staraction:hover {
+  background-color: #f3f4f6;
+  color: #ffb900 !important;
+}
+.heartaction {
+  transition: 0.3s;
+  color: gray;
+}
+.heartaction:hover {
+  background-color: #f3f4f6;
+  color: #f30968 !important;
+}
+.editaction {
+  color: gray;
+  transition: 0.3s;
+}
+.editaction:hover {
+  background-color: #dbeafe;
+  color: blue;
+}
+.trashaction {
+  color: grey;
+  transition: 0.3s;
+}
+.trashaction:hover {
+  color: red;
+  background-color: #fef1f2;
+}
+.wh-40 {
+  width: 40px;
+  height: 40px;
+}
+
+.favv .lightgreen {
+  transition: 0.3s;
+}
+.favdiv:hover {
+  background-color: #fffbeb;
+}
+.favdiv:hover .lightgreen {
+  background-color: #00bc7d;
+  color: white;
+}
+.emerdiv {
+  transition: 0.3s;
+  cursor: pointer;
+}
+.emerdiv:hover {
+  background-color: #fef1f2;
+}
+.emerdiv:hover .bg-redd {
+  background-color: red;
+  color: white;
+  transition: 0.3s;
+}
+.bg-redd {
+  transition: 0.3s;
+  background-color: #fef1f2;
+  color: red;
+}
+
+.favdiv {
+  cursor: pointer;
+  transition: 0.3s;
+}
+.shadow-small {
+  box-shadow: 0 0.1rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+.shadow-medium {
+  box-shadow: 0 0.1rem 0.25rem rgba(0, 0, 0, 0.075);
+  transition: 0.3s;
+}
+.shadow-medium:hover {
+  box-shadow: 0 0.3rem 0.26rem rgba(0, 0, 0, 0.075);
+}
+.starbg {
+  background-color: #fff7ed;
+
+  transition: 0.3s;
+}
+.starbg:hover {
+  background-color: #fff3c6;
+}
+.heartbg {
+  background-color: #fef2f2;
+  transition: 0.3s;
+}
+
+.heartbg:hover {
+  background-color: #ffe4e6;
+}
